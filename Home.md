@@ -10,6 +10,7 @@ https://www.learnjavaonline.org
 
 ## 진행 
 1. 1주차 ~ 3주차 (09.27 ~ 09.29)
+  - 1차: https://github.com/calvin0627/java-study/wiki/1.-JVM
 2. 4주차 ~ 6주차 (09.30 ~ 10.02)
 3. 7주차 ~ 9주차
 4. 10주차
