@@ -9,17 +9,8 @@ https://www.learnjavaonline.org
 
 
 ## 진행 
-1. 1주차 ~ 2주차 (09.27 ~ 09.29)
-  - 1차: https://github.com/calvin0627/java-study/wiki/1.-JVM
-2. 3주차 ~ 5주차 (09.30 ~ 10.02)
-3. 6주차 ~ 7주차
-4. 8주차 ~ 9주차
-5. 10주차
-6. 11주차
-7. 12주차
-8. 13주차
-9. 14주차
-10. 15주차
+1차: https://github.com/calvin0627/java-study/wiki/1.-JVM **1~2**
+2차: https://github.com/calvin0627/java-study/issues/5 **3~4**
 
 ## 스터디
 - 매주 수요일 토요일 미팅
