@@ -9,9 +9,11 @@ https://www.learnjavaonline.org
 
 
 ## 진행 
-1차: https://github.com/calvin0627/java-study/wiki/1.-JVM **1~2**
+[1차](https://github.com/calvin0627/java-study/wiki/1.-JVM) **1~2**
 
-2차: https://github.com/calvin0627/java-study/issues/5 **3~4**
+[2차](https://github.com/calvin0627/java-study/issues/5) **3~4**
+
+[3차](https://github.com/calvin0627/java-study/issues/8) **5~6**
 
 
 
