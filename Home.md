@@ -10,7 +10,10 @@ https://www.learnjavaonline.org
 
 ## 진행 
 1차: https://github.com/calvin0627/java-study/wiki/1.-JVM **1~2**
+
 2차: https://github.com/calvin0627/java-study/issues/5 **3~4**
+
+
 
 ## 스터디
 - 매주 수요일 토요일 미팅
