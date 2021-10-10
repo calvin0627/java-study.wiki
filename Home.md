@@ -17,6 +17,8 @@ https://docs.oracle.com/javase/tutorial/java/
 
 [3차: **5~6**](https://github.com/calvin0627/java-study/issues/8) 
 
+[4차: **7~8**](https://github.com/calvin0627/java-study/issues/12)
+
 
 
 ## 스터디
