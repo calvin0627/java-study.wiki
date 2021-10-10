@@ -7,6 +7,8 @@ https://github.com/whiteship/live-study/issues?q=is%3Aissue+is%3Aclosed
 
 https://www.learnjavaonline.org
 
+https://docs.oracle.com/javase/tutorial/java/
+
 
 ## 진행 
 [1차: **1~2**](https://github.com/calvin0627/java-study/wiki/1.-JVM) 
