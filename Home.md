@@ -1,6 +1,6 @@
 # 자바 스터디
 ## 기간
-2021.09.27 - 2021.10.10
+2021.09.27 - 
 
 ## 참고
 https://github.com/whiteship/live-study/issues?q=is%3Aissue+is%3Aclosed
