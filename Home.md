@@ -11,13 +11,13 @@ https://docs.oracle.com/javase/tutorial/java/
 
 
 ## 진행 
-[1차: **1~2**](https://github.com/calvin0627/java-study/wiki/1.-JVM) 
+[1차: **Chapter 1~2**](https://github.com/calvin0627/java-study/wiki/1.-JVM) 
 
-[2차: **3~4**](https://github.com/calvin0627/java-study/issues/5) 
+[2차: **Chapter 3~4**](https://github.com/calvin0627/java-study/issues/5) 
 
-[3차: **5~6**](https://github.com/calvin0627/java-study/issues/8) 
+[3차: **Chapter 5~6**](https://github.com/calvin0627/java-study/issues/8) 
 
-[4차: **7~8**](https://github.com/calvin0627/java-study/issues/12)
+[4차: **Chapter 7~8**](https://github.com/calvin0627/java-study/issues/12)
 
 
 
